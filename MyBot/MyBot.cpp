@@ -4,11 +4,14 @@
 #include <iostream>
 #include <stdio.h>
 #include <ctime>
+#include <cstdlib>
 #include <time.h>
 using namespace std;
 
 
-const std::string    BOT_TOKEN = "YOUR_DISCORD_BOT_TOKEN";
+// The bot token comes from the DISCORD_BOT_TOKEN environment variable; never commit it.
+const char* const    BOT_TOKEN_ENV = std::getenv("DISCORD_BOT_TOKEN");
+const std::string    BOT_TOKEN = BOT_TOKEN_ENV ? BOT_TOKEN_ENV : "";
 const dpp::snowflake MY_GUILD_ID = 1050945608011227257;
 
 const std::vector<std::string> split(const std::string& str, const std::string& pattern) {
