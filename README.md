@@ -1,10 +1,8 @@
 # Deadline Manager
 
-> A Discord bot written in C++ with D++ by our team for the Coding101 programming contest (finalist round, 2022). Members register deadlines with slash commands; the bot keeps them in linked lists, shows what is still open, and reports who missed a deadline.
+> A Discord bot written in C++ with D++ as a team project (2022). Members register deadlines with slash commands; the bot keeps them in linked lists, shows what is still open, and reports who missed a deadline.
 
-Coding101 程式競賽的複賽作品（2022，團隊專題）：用 C++ 和 [D++](https://dpp.dev/) 寫的 Discord 機器人，幫專案小組記錄每個人負責的任務與截止時間。
-
-影片：[複賽作品介紹](https://www.youtube.com/watch?v=gC13vb3KaMc) · [作品展示](https://www.youtube.com/watch?v=wt5gavAVwCQ)
+2022 年和同學合作的團隊專題：用 C++ 和 [D++](https://dpp.dev/) 寫的 Discord 機器人，幫專案小組記錄每個人負責的任務與截止時間。
 
 ## 指令
 
